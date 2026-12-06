@@ -1,0 +1,13 @@
+{
+  "name": "22G CAR POINT",
+  "short_name": "22G Cars",
+  "description": "22G CAR POINT - Drive Your Dream. Browse 60+ verified budget cars with 360 view, EMI calculator, and instant deals.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#092c6c",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
