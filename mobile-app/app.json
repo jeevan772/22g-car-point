@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "22G CAR POINT",
+    "slug": "22g-car-point",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": { "package": "com.carpoint22g.app" },
+    "ios": { "bundleIdentifier": "com.carpoint22g.app" }
+  }
+}
